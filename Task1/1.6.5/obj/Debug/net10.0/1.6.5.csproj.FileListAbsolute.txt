@@ -1,0 +1,14 @@
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/bin/Debug/net10.0/1.6.5
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/bin/Debug/net10.0/1.6.5.deps.json
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/bin/Debug/net10.0/1.6.5.runtimeconfig.json
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/bin/Debug/net10.0/1.6.5.dll
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/bin/Debug/net10.0/1.6.5.pdb
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.AssemblyInfoInputs.cache
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.AssemblyInfo.cs
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.csproj.CoreCompileInputs.cache
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.dll
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/refint/1.6.5.dll
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.pdb
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/1.6.5.genruntimeconfig.cache
+/Users/danilamakovskiy/Desktop/PR6/Task1/1.6.5/obj/Debug/net10.0/ref/1.6.5.dll

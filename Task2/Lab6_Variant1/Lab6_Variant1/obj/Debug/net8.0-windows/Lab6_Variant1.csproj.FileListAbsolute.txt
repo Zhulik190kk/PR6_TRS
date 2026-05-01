@@ -1,0 +1,16 @@
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.Form1.resources
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.csproj.GenerateResource.cache
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.AssemblyInfoInputs.cache
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.AssemblyInfo.cs
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.csproj.CoreCompileInputs.cache
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\bin\Debug\net8.0-windows\Lab6_Variant1.exe
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\bin\Debug\net8.0-windows\Lab6_Variant1.deps.json
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\bin\Debug\net8.0-windows\Lab6_Variant1.runtimeconfig.json
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\bin\Debug\net8.0-windows\Lab6_Variant1.dll
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\bin\Debug\net8.0-windows\Lab6_Variant1.pdb
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.dll
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\refint\Lab6_Variant1.dll
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.pdb
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\Lab6_Variant1.genruntimeconfig.cache
+C:\Users\makov\Desktop\Task2\Lab6_Variant1\Lab6_Variant1\obj\Debug\net8.0-windows\ref\Lab6_Variant1.dll

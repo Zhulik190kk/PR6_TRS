@@ -1,0 +1,14 @@
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/bin/Debug/net10.0/6.1
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/bin/Debug/net10.0/6.1.deps.json
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/bin/Debug/net10.0/6.1.runtimeconfig.json
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/bin/Debug/net10.0/6.1.dll
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/bin/Debug/net10.0/6.1.pdb
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.AssemblyInfoInputs.cache
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.AssemblyInfo.cs
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.csproj.CoreCompileInputs.cache
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.dll
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/refint/6.1.dll
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.pdb
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/6.1.genruntimeconfig.cache
+/Users/danilamakovskiy/Desktop/PR6/Examples/6.1/obj/Debug/net10.0/ref/6.1.dll
